@@ -1,5 +1,4 @@
 # PhishGuard-AI
-# PhishGuard-AI
 
 **AI-Powered Phishing Email Detection**
 

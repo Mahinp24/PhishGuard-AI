@@ -1,1 +1,27 @@
 
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Temporary files
+*.log
+.DS_Store
+
+# VS Code workspace settings
+.vscode/
+
